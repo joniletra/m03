@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EX08 - Product Objects</title>
+</head>
+<body>
+
+    <h1>Exercício 08 - Produtos</h1>
+
+    <label>Pesquisar produto:</label>
+    <input type="text" id="pesquisa">
+
+    <br><br>
+
+    <label>Categoria:</label>
+    <select id="categoria">
+        <option value="">Todas</option>
+        <option value="Informática">Informática</option>
+        <option value="Acessórios">Acessórios</option>
+    </select>
+
+    <br><br>
+
+    <label>Disponibilidade:</label>
+    <select id="disponibilidade">
+        <option value="">Todos</option>
+        <option value="true">Disponíveis</option>
+        <option value="false">Indisponíveis</option>
+    </select>
+
+    <br><br>
+
+    <label>Preço máximo:</label>
+    <input type="number" id="preco" min="0">
+
+    <br><br>
+
+    <label>Ordenar:</label>
+    <select id="ordem">
+        <option value="">Sem ordenação</option>
+        <option value="precoCrescente">Preço crescente</option>
+        <option value="precoDecrescente">Preço decrescente</option>
+        <option value="nomeCrescente">Nome A-Z</option>
+        <option value="nomeDecrescente">Nome Z-A</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="mostrarProdutos()">Pesquisar</button>
+
+    <h2>Lista de Produtos</h2>
+    <div id="resultados"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
